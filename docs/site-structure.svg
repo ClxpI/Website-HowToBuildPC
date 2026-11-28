@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="960" height="400" fill="#ffffff"/>
+<rect x="20" y="16" width="920" height="46" rx="3" fill="#222222"/>
+<text x="40" y="44" fill="#ffffff" font-size="13">Menu on every page (CSS only):</text>
+<text x="300" y="44" fill="#ffffff" font-size="13">HOME</text>
+<text x="420" y="44" fill="#ffffff" font-size="13">STEPS</text>
+<text x="540" y="44" fill="#ffffff" font-size="13">ABOUT</text>
+<text x="660" y="44" fill="#ffffff" font-size="13">CONTACT</text>
+<text x="780" y="44" fill="#bbbbbb" font-size="12">Steps opens on hover</text>
+<rect x="20" y="96" width="140" height="48" rx="3" fill="#f2f2f2" stroke="#222"/><text x="90" y="125" text-anchor="middle">index.html</text>
+<rect x="20" y="300" width="140" height="48" rx="3" fill="#f2f2f2" stroke="#222"/><text x="90" y="324" text-anchor="middle">about.html</text>
+<rect x="180" y="300" width="140" height="48" rx="3" fill="#f2f2f2" stroke="#222"/><text x="250" y="324" text-anchor="middle">contact.html</text>
+<rect x="340" y="300" width="140" height="48" rx="3" fill="#f2f2f2" stroke="#222"/><text x="410" y="324" text-anchor="middle">sent.html</text>
+<path d="M320 324 H340" stroke="#222" fill="none"/><text x="330" y="292" text-anchor="middle" font-size="11" fill="#555">form action</text>
+<rect x="180" y="96" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="238" y="119" text-anchor="middle" font-size="12">step1.html</text>
+<text x="238" y="138" text-anchor="middle" font-size="12" fill="#444">Components</text>
+<rect x="306" y="96" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="364" y="119" text-anchor="middle" font-size="12">step2.html</text>
+<text x="364" y="138" text-anchor="middle" font-size="12" fill="#444">Workspace</text>
+<rect x="432" y="96" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="490" y="119" text-anchor="middle" font-size="12">step3.html</text>
+<text x="490" y="138" text-anchor="middle" font-size="12" fill="#444">CPU</text>
+<rect x="558" y="96" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="616" y="119" text-anchor="middle" font-size="12">step4.html</text>
+<text x="616" y="138" text-anchor="middle" font-size="12" fill="#444">RAM</text>
+<rect x="684" y="96" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="742" y="119" text-anchor="middle" font-size="12">step5.html</text>
+<text x="742" y="138" text-anchor="middle" font-size="12" fill="#444">Motherboard</text>
+<rect x="810" y="96" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="868" y="119" text-anchor="middle" font-size="12">step6.html</text>
+<text x="868" y="138" text-anchor="middle" font-size="12" fill="#444">Storage</text>
+<rect x="180" y="170" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="238" y="193" text-anchor="middle" font-size="12">step7.html</text>
+<text x="238" y="212" text-anchor="middle" font-size="12" fill="#444">Power supply</text>
+<rect x="306" y="170" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="364" y="193" text-anchor="middle" font-size="12">step8.html</text>
+<text x="364" y="212" text-anchor="middle" font-size="12" fill="#444">Graphics card</text>
+<rect x="432" y="170" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="490" y="193" text-anchor="middle" font-size="12">step9.html</text>
+<text x="490" y="212" text-anchor="middle" font-size="12" fill="#444">Test</text>
+<rect x="558" y="170" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="616" y="193" text-anchor="middle" font-size="12">step10.html</text>
+<text x="616" y="212" text-anchor="middle" font-size="12" fill="#444">Operating system</text>
+<rect x="684" y="170" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="742" y="193" text-anchor="middle" font-size="12">step11.html</text>
+<text x="742" y="212" text-anchor="middle" font-size="12" fill="#444">Drivers</text>
+<rect x="810" y="170" width="116" height="56" rx="3" fill="#e8eef7" stroke="#222"/>
+<text x="868" y="193" text-anchor="middle" font-size="12">step12.html</text>
+<text x="868" y="212" text-anchor="middle" font-size="12" fill="#444">Optimise</text>
+<path d="M160 120 H180" stroke="#222" fill="none"/>
+<text x="180" y="86" font-size="12" fill="#555">Each step links to the next one at the bottom of the page</text>
+<text x="20" y="256" font-size="12" fill="#555">Step 8: skip to step 9 if there is no graphics card. Step 9: if the test fails, go to Contact.</text>
+<text x="500" y="324" font-size="12" fill="#555">Outside links: PCPartPicker (step 1),</text><text x="500" y="342" font-size="12" fill="#555">linux.org (step 10).</text>
+</svg>
